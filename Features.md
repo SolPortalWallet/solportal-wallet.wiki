@@ -18,6 +18,8 @@
 - **Same-chain swaps** — Jupiter quotes with Token Check warnings in the swap flow.
 - **Wallet X-ray** — free read-only report for any Solana address.
 - **Token Check** — free token risk verdict before swapping.
+- **Survival Radar** — real CoinGecko data on which new Solana pools survive: https://app.solportalwallet.com/survival-radar
+- **Solana Wallet Wrapped 2026** — https://app.solportalwallet.com/wrapped
 - **Liquid staking** — JitoSOL and mSOL.
 - **Passkey sign-up** where supported.
 - **Chrome extension** — live on the Chrome Web Store. Edge Add-ons in review. Firefox submitted/under review.
